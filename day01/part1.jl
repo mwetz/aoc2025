@@ -1,5 +1,3 @@
-lines = readlines("C:/tmp/aoc/2025/day01/input.txt")
-
 function count_zeros(lines)
     pos = 50
     count = 0
@@ -17,4 +15,9 @@ function count_zeros(lines)
     return count
 end
 
-println(count_zeros(lines))
+function main()
+    lines = readlines("C:/tmp/aoc/2025/day01/input.txt")
+    println(count_zeros(lines))
+end
+
+@time main()

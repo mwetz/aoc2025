@@ -1,5 +1,3 @@
-lines = readlines("C:/tmp/aoc/2025/day03/input.txt")
-
 function check_joltage(line)
     vals = parse.(Int, [i for i in line])
     act = Vector{Int}(undef, 12)
@@ -15,4 +13,9 @@ function check_joltage(line)
     return sum(act .* pot)
 end
 
-println(sum(check_joltage.(lines)))
+function main()
+    lines = readlines("C:/tmp/aoc/2025/day03/input.txt")    
+    println(sum(check_joltage.(lines)))
+end
+
+@time main()
