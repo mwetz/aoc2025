@@ -13,7 +13,6 @@ function get_total_valid(ranges)
             active = filter(x -> x[1] <= e, ranges)
             ranges = setdiff(ranges, active)
         end
-        println(s, e)
         total += e - s + 1
     end
     return total
